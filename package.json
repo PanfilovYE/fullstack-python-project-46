@@ -20,5 +20,8 @@
   "homepage": "https://github.com/PanfilovYE/fullstack-python-project-46#readme",
   "bin": {
     "gendiff": "bin/gendiff.js"
+  },
+  "dependencies": {
+    "lodash": "^4.18.1"
   }
 }

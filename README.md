@@ -10,19 +10,51 @@
 ## Стек
 
 - JavaScript
+- Node.js
+- lodash
 
 ## Установка
-
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
 
 ```bash
 git clone https://github.com/PanfilovYE/fullstack-python-project-46.git
 cd fullstack-python-project-46
+npm install
+npm link
 ```
+
+`npm link` нужен, чтобы команда `gendiff` была доступна в терминале. Без него утилиту можно запускать так: `node bin/gendiff.js`.
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+```bash
+gendiff [options] <filepath1> <filepath2>
+```
+
+Опции:
+- `-V, --version` — вывести номер версии;
+- `-f, --format <type>` — выбрать формат вывода (по умолчанию `stylish`);
+- `-h, --help` — показать справку.
+
+Пример сравнения двух плоских JSON-файлов:
+
+```bash
+gendiff file1.json file2.json
+```
+
+```
+{
+  - follow: false
+    host: hexlet.io
+  - proxy: 123.234.53.22
+  - timeout: 50
+  + timeout: 20
+  + verbose: true
+}
+```
+
+Демонстрация работы:
+
+[![asciicast](https://asciinema.org/a/eL9QYG08TN7oPtdY.svg)](https://asciinema.org/a/eL9QYG08TN7oPtdY)
 
 ---
 
