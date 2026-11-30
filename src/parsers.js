@@ -1,16 +1,15 @@
-import { readFileSync } from 'node:fs'
-import path from 'node:path'
+import { load } from 'js-yaml'
 
-export const parse = (filepath) => {
-  const absolutePath = path.resolve(process.cwd(), filepath)
-  const data = readFileSync(absolutePath, 'utf-8')
-  const ext = path.extname(absolutePath).toLowerCase()
-
-  if (ext === '.json') {
-    return JSON.parse(data)
+export const parse = (content, format) => {
+  switch (format) {
+    case 'json':
+      return JSON.parse(content)
+    case 'yml':
+    case 'yaml':
+      return load(content)
+    default:
+      throw new Error(`Unsupported file format: ${format}`)
   }
-
-  throw new Error(`Unsupported file format: ${ext}`)
 }
 
 export default parse
