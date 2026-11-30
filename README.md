@@ -1,3 +1,5 @@
+[![CI](https://github.com/PanfilovYE/fullstack-python-project-46/actions/workflows/ci.yml/badge.svg)](https://github.com/PanfilovYE/fullstack-python-project-46/actions/workflows/ci.yml)
+
 # Вычислитель отличий (JS)
 
 [![hexlet-check](https://github.com/PanfilovYE/fullstack-python-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/PanfilovYE/fullstack-python-project-46/actions)
