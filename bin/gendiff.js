@@ -3,6 +3,7 @@ import { parseArgs } from 'node:util'
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
+import genDiff from '../index.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const pkg = JSON.parse(
@@ -38,7 +39,13 @@ if (values.version) {
 }
 
 const [filepath1, filepath2] = positionals
+
+if (!filepath1 || !filepath2) {
+  console.error('Error: two file paths are required')
+  process.exit(1)
+}
+
 const format = values.format ?? 'stylish'
 
-// пока просто выводим
-console.log({ filepath1, filepath2, format })
+const diff = genDiff(filepath1, filepath2, format)
+console.log(diff)
