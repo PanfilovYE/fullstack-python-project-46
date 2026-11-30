@@ -58,6 +58,7 @@ gendiff file1.json file2.json
 
 [![asciicast](https://asciinema.org/a/eL9QYG08TN7oPtdY.svg)](https://asciinema.org/a/eL9QYG08TN7oPtdY)
 
+[![asciicast](https://asciinema.org/a/34bGWiSBc7ILKCnG.svg)](https://asciinema.org/a/34bGWiSBc7ILKCnG)
 ---
 
 <details>
