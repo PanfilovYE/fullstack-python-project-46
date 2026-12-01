@@ -79,3 +79,7 @@ gendiff file1.json file2.json
 ## О Хекслете
 
 [Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
+
+Пример вывода в формате json:
+
+[![asciicast](https://asciinema.org/a/PFvFc1eMw8sDcgvI.svg)](https://asciinema.org/a/PFvFc1eMw8sDcgvI)

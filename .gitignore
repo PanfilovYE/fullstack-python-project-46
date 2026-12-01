@@ -5,3 +5,4 @@ coverage/
 demo-yaml.cast
 demo-nested.cast
 demo-plain.cast
+demo-json.cast
