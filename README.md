@@ -59,6 +59,10 @@ gendiff file1.json file2.json
 [![asciicast](https://asciinema.org/a/eL9QYG08TN7oPtdY.svg)](https://asciinema.org/a/eL9QYG08TN7oPtdY)
 
 [![asciicast](https://asciinema.org/a/34bGWiSBc7ILKCnG.svg)](https://asciinema.org/a/34bGWiSBc7ILKCnG)
+
+Пример сравнения файлов с вложенной структурой:
+
+[![asciicast](https://asciinema.org/a/XgXUyfuGzkXZ17je.svg)](https://asciinema.org/a/XgXUyfuGzkXZ17je)
 ---
 
 <details>

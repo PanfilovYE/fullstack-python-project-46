@@ -11,14 +11,14 @@ const expected = readFileSync(
 ).trim()
 
 describe('genDiff', () => {
-  it('compares two flat JSON files and returns stylish diff', () => {
+  it('compares two nested JSON files and returns stylish diff', () => {
     const filepath1 = path.join(fixturesPath, 'file1.json')
     const filepath2 = path.join(fixturesPath, 'file2.json')
 
     expect(genDiff(filepath1, filepath2)).toBe(expected)
   })
 
-  it('compares two flat YAML files and returns stylish diff', () => {
+  it('compares two nested YAML files and returns stylish diff', () => {
     const filepath1 = path.join(fixturesPath, 'file1.yml')
     const filepath2 = path.join(fixturesPath, 'file2.yml')
 
